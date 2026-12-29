@@ -1,0 +1,29 @@
+title: Graeme Moffat
+author: Graeme Moffat
+description: >-
+  Writing, talks, and projects on neurotechnology, innovation policy, and the Canadian economy.
+url: "https://graememoffat.github.io"
+baseurl: ""
+
+theme: minima
+permalink: /:title/
+show_excerpts: true
+excerpt_separator: "<!--more-->"
+
+header_pages: []
+
+github_username: graememoffat
+linkedin_username: graememoffat
+
+minima:
+  date_format: "%B %-d, %Y"
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - README.md

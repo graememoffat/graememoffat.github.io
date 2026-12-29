@@ -1,0 +1,52 @@
+---
+layout: post
+title: "Should we feel sorry for Canadian billionaires?"
+date: 2020-01-01 12:26:00 +0000
+permalink: /should-we-feel-sorry-for-canadian-billionaires/
+---
+
+<p>Last week, my friend <a href="https://munkschool.utoronto.ca/publicpolicy/sean-speer/">Sean Speer</a> and I took on Linda McQuaig and Armine Yalnizyan in a television debate, produced by Wodek Szemberg and moderated by Steve Paikin, for <a href="https://www.youtube.com/watch?v=4RVUBi15Djo">The Agenda on TVO. </a>It was fun. If you grew up in Ontario in the 70s, 80s, or 90s, you started out watching <a href="https://en.wikipedia.org/wiki/Polka_Dot_Door">The Polka-Dot Door</a>, then one day you’re watching The Agenda and it occurs to you that you’re an adult. Life goes <a href="https://www.tvokids.com/preschool/polkaroo">Polkaroo</a>-to-Paikin. All that is to say: I was happy to be on TVO.</p>
+
+<p>The proposition we debated was “should we tax billionaires out of existence?”</p>
+
+<!--more-->
+
+<p>It was an intentionally provocative question (because TV debates are otherwise no fun) and I had initially agreed to participate out of a sense that it might be fun to argue something that seems utterly indefensible these days: billionaires are fine, and we shouldn’t be too bothered by them. I was pretty sure there was no way for our side to win, but where’s the fun in being Apollo Creed when you can be Rocky Balboa? Take the underdog spot and make the most of it.<br><br>I’m not an economist (which should be readily apparent if you watch the debate), but I do have some scientific training and have worked pretty extensively with data. When I set out to understand this obsession with billionaires and wealth inequality, it was from a perspective that I think many people share: inequality is a growing problem, and there’s a general sense that it’s either getting much worse, or is already worse than ever, or both.<br><br>When you go beyond the clickbait headlines, though, the picture of wealth and inequality in Canada looks very different from the narrative. In fact, as&nbsp;<a href="https://www.tvo.org/video/a-wealth-tax-in-canada">Brett House pointed out in an earlier TVO panel</a>, much of what we think of inequality in Canada is actually the American story. Below is just a quick take that I’ll expand on in a later blog post.<br><br>There are a number of ways you can measure inequality, but the two most common are wealth inequality (how much wealth is held by top vs bottom and everyone in between) and income inequality (how much more money some people make than others).<br><br>You might think that billionaires with too much wealth are a significant driver of wealth inequality in Canada. I didn’t know what the answer was, so I went and looked and here’s what I found: not only are billionaires a tiny fraction, but&nbsp;<em>almost every Canadian who owned real estate in the past 15 years has done better than the billionaires</em>.</p>
+
+<p>This is the Statistics Canada figure for total national wealth (from&nbsp;<a href="https://www150.statcan.gc.ca/n1/daily-quotidien/181214/cg-a001-png-eng.htm">here</a>).</p>
+
+<figure class="post-figure"><img src="/assets/images/should-we-feel-sorry-for-canadian-billio-1.png" alt="" loading="lazy" /></figure>
+
+<p>I took the same data, added the total wealth of all Canadian billionaires from the Forbes Billionaires List – the same reference source we used for our debate – and replotted the bar chart. (I interpolated from 2015 to 2018 to get the 2016 and 2017 values, because they weren’t in the data file I had.)</p>
+
+<figure class="post-figure"><img src="/assets/images/should-we-feel-sorry-for-canadian-billio-2.png" alt="" loading="lazy" /></figure>
+
+<p>Seriously: billionaire wealth is in that bar chart. Squint hard and look for the blue at the bottom.</p>
+
+<p>In 2007, the total wealth of all Canadians on the Forbes list was $110 billion Canadian dollars. In 2018, it was $194 billion. The net value of&nbsp;<em>all real estate in Canada&nbsp;</em>grew faster than the sum of all Canadian billionaires’ wealth. I am not making this up.&nbsp;<a href="https://github.com/dashamet/billionaires">The data</a>&nbsp;are public. You can check.<br><br>On the whole, established Canadian billionaires would be richer if they’d just invested in real estate around 2007 instead of owning large, complex, difficult-to-manage companies. That is&nbsp;<em>crazy.</em>&nbsp;(In contrast, US billionaire wealth has dramatically outperformed real estate over the same time frame.)<br><br>The estimated value of Canadian real estate (the largest component of national wealth) was $8752 billion in 2018. All Canadian billionaires (not just the ones who live in Canada) have a total combined net worth equivalent to 194/8752 =&nbsp;<em>2.2% of Canadian real estate</em>.</p>
+
+<p>Do we have a problem with wealth inequality in Canada? Maybe we do. Thanks to the fastest and most persistent rise in house prices in Canadian history, there are now&nbsp;<em>a couple million millionaires</em>&nbsp;in Canada.</p>
+
+<figure class="post-figure"><img src="/assets/images/should-we-feel-sorry-for-canadian-billio-3.png" alt="" loading="lazy" /></figure>
+
+<p>If you’re going to redress wealth inequality in Canada, the numbers paint a clear picture: the overwhelming bulk of wealth is in the houses, pensions, and savings of ordinary Canadians. If you somehow took every penny from every billionaire, you wouldn’t even make a dent in wealth inequality. This is obvious when you even just look at the numbers<strong>. In Canada, there are about fifty thousand millionaires for every billionaire</strong>. To paraphrase a famous politician, the problem with making billionaires pay is that you very quickly run out of billionaires’ money.</p>
+
+<p>We now arrive at an important series of questions. When we talk about “taxing billionaires out of existence,” are we talking about just getting rid of billionaires for the sake of not having billionaires, or are we talking about really, seriously redressing wealth inequality?</p>
+
+<p>The proposals on the table in the US Democratic Party’s leadership contest – 3% or 7% wealth taxes – would sting billionaires, no doubt, but wouldn’t eliminate them. More than that, you can’t just take money from billionaires, because their wealth is only very rarely in any kind of liquid form: billionaires own companies. In a democratic society, one can only become a billionaire by starting or co-owning a very, very successful company, or by inheriting one. There’s really no other way.</p>
+
+<p>To tax them out of existence, then, the government can’t just force billionaires to pay taxes, because their wealth is tied up in companies, which are made up of people, assets, buildings, intellectual property, customers, value chains, etc.</p>
+
+<p>The government then has only two options: force billionaires to sell their companies to other companies – at a steep discount, because the sale is forced – or&nbsp;<em>seize and control the companies.&nbsp;</em>(I can’t see any other way this would work, but I’m all ears if you have another solution.)</p>
+
+<p>It’s here that we come to the crux of the inequality debate. Behind the slogans and clickbait (“every billionaire is a policy failure”) we’re not just talking about billionaires, but rather a much more radical, aggressive agenda for economic redistribution.</p>
+
+<p>You can go and read the proposals of Thomas Piketty, one of the most popular social scientists working on the subject of inequality, to see what’s really being suggested. Piketty’s latest book,&nbsp;<em>Capital &amp; Ideology</em>, addresses what tax rates should be in order to achieve his idea of economic justice. Excerpts of his book are&nbsp;<a href="http://piketty.pse.ens.fr/files/Piketty2019Extraits.pdf">here</a>.</p>
+
+<p>I’m going to spoil it for you.</p>
+
+<figure class="post-figure"><img src="/assets/images/should-we-feel-sorry-for-canadian-billio-4.png" alt="" loading="lazy" /></figure>
+
+<p>Under Piketty’s proposed tax regime, billionaires would pay a marginal wealth tax rate of 99% – 90% wealth tax and 90% inheritance tax (on whatever is left after the wealth tax).<br><br>It’s not just billionaires, of course. Let’s say you work for your whole life, build a nest egg, invest what you earn, maybe even build and sell a business, and manage to save two or three or five million dollars. You’re pretty far from owning a yacht (you could barely afford a house in Toronto or Vancouver). Your marginal tax rate under the Piketty regime would be&nbsp;<em>2% of your net wealth every year</em>&nbsp;and inheritance tax somewhere around&nbsp;<em>50% or 60% of your total wealth</em>.<br><br>Radically redressing inequality in the manner suggested by many, including my counterpart Linda McQuaig in the TVO debate, cannot be about a wealth tax of 3% or 7% if it’s going to achieve its stated ends. It’s about what Thomas Piketty himself outlines in&nbsp;<em>Capital &amp; Ideology:</em>&nbsp;“<em>Seule une vaste expérimentation collective, au fur et à mesure de l’histoire des sociétés humaines, pourra nous permettre de faire quelques progrès dans cette direction</em>….&nbsp;<em>dépasser le capitalisme et la propriété privée et de mettre en place le socialisme participatif</em>.”<br><br>We should have progressive taxation, and we should close the tax loopholes that allow a few very wealthy people to pay lower effective tax rates than average Canadians. We should have a welfare state. We should have a decent minimum wage and a decent public education system. In Canada, we’ve managed most of these things already, and we can reasonably debate whether to raise or lower taxes or social benefits. We haven’t had to eliminate billionaires to achieve any of the generous welfare state that we enjoy and to which many now feel entitled. I haven’t even addressed the notion of whether a society that enables people to become billionaires is in fact better or wealthier than one that doesn’t. (Spoiler: it is. More on that later.)<br><br>Are we ready, then, to go down this road of “first, let’s get all the billionaires?” Several horrifying examples in the twentieth century showed us what can happen when someone wins the argument, in Piketty’s words, that “only a vast collective experiment… can allow us to make progress in this direction…. to move beyond capitalism and private property and put in place a participative socialism.”</p>
+
+<p>Be careful what you wish for. You just might get it.</p>
